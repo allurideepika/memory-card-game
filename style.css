@@ -1,0 +1,84 @@
+/* Page background */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+    color: #1f2937;
+}
+
+/* Title */
+h1 {
+    margin-top: 20px;
+    font-size: 36px;
+    color: #1e3a8a;
+}
+
+/* Level text */
+h2 {
+    margin: 10px 0 20px;
+    font-weight: 500;
+    color: #374151;
+}
+
+/* Game board */
+.game-container {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    gap: 18px;
+    justify-content: center;
+    margin: auto;
+}
+
+/* Card style */
+.card {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(145deg, #93c5fd, #bfdbfe);
+    color: #1e293b;
+    font-size: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 16px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* Flipped card */
+.card.flipped {
+    background: linear-gradient(145deg, #6ee7b7, #a7f3d0);
+}
+
+/* Restart button */
+button {
+    margin-top: 28px;
+    padding: 12px 34px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #60a5fa, #3b82f6);
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Button hover */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 18px rgba(0,0,0,0.35);
+}
+
+/* Button click */
+button:active {
+    transform: scale(0.96);
+}
